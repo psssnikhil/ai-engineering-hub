@@ -19,4 +19,8 @@ python 01-starter.py   # use the starter file name below
 
 - `01-solution.py`
 
+## Notebooks
+
+- [Evaluate RAG answers and enforce CI quality gates](02-rag-evals.ipynb)
+
 Back to [course overview](../index.md).
